@@ -18,7 +18,7 @@ export default function App() {
             <main className="container">
                 {data.map(item => (
                     <Entry 
-                        id={item.id}
+                        key={item.id}
                         img={item.img}
                         title={item.title}
                         country={item.country}
